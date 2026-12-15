@@ -1,2 +1,2 @@
 name = "MouseX-Types-Instant"
-# badges = ["travis"]
+badges = ["github-actions/test.yml"]
