@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/MouseX-Types-Instant/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/MouseX-Types-Instant/actions)
 # NAME
 
 MouseX::Types::Instant - It's new $module
